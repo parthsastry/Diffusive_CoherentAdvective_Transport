@@ -224,8 +224,8 @@ data/
 | META3.2 DT all-satellite eddy trajectories (AVISO) | eddy tracks for {S}<sub>eddy</sub> | <https://www.aviso.altimetry.fr/en/data/products/value-added-products/global-mesoscale-eddy-trajectory-product/meta3-2-dt.html> |
 | ECCO2 cube92 state estimate | u′<sub>rms</sub> | <https://ecco-group.org/> (PO.DAAC) |
 | GLED v1.0 (Liu & Abernathey 2023) | coherent eddies for advective deposition, Fig. 4, S9–S12 | <https://zenodo.org/records/7349753> |
-| Cole et al. (2015) diffusivities | Fig. S1 comparison | dataset of Cole et al. (2015) |
-| Groeskamp et al. (2020) diffusivities | Fig. S1 comparison | dataset of Groeskamp et al. (2020) |
+| Cole et al. (2015) diffusivities | Fig. S1 comparison | <[dataset of Cole et al. (2015)](https://darchive.mblwhoilibrary.org/entities/publication/c7540695-d38a-5142-95a9-5a3ca84a7f42)> |
+| Groeskamp et al. (2020) diffusivities | Fig. S1 comparison | [dataset of Groeskamp et al. (2020)](https://figshare.com/articles/dataset/Groeskamp_et_al_2020_-_mixing_diffusivities/12554555) |
 
 ---
 
