@@ -402,3 +402,10 @@ the expensive steps.
   82, 81–100.
 - Simoes-Sousa, I. T., Rocha, C., Tandon, A., & Schmidt, A. Integrating global ocean
   profiles data with altimetry-derived eddies (2025), <https://zenodo.org/records/17425853>.
+
+---
+
+## License and citation
+
+The code is released under the [MIT License](LICENSE). To cite it, use GitHub's
+"Cite this repository" button or the metadata in [CITATION.cff](CITATION.cff).

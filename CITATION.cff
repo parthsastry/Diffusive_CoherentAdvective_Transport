@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or the archived datasets, please cite the paper and the software as below."
+title: "Diffusive and Coherent Advective Transport via Mesoscale Eddies in the Global Ocean (analysis code)"
+type: software
+authors:
+  - family-names: Sastry
+    given-names: Parth
+    affiliation: "University of Massachusetts Dartmouth"
+    orcid: "https://orcid.org/0000-0001-9645-5453"
+  - family-names: Tandon
+    given-names: Amit
+    orcid: "https://orcid.org/0000-0001-7124-1512"
+    affiliation: "University of Massachusetts Dartmouth, School for Marine Science and Technology"
+repository-code: "https://github.com/parthsastry/Diffusive_CoherentAdvective_Transport"
+license: MIT
+keywords:
+  - mesoscale eddies
+  - eddy diffusivity
+  - ocean mixing
+  - coherent advective transport
+  - physical oceanography
+preferred-citation:
+  type: article
+  title: "Diffusive and Coherent Advective Transport via Mesoscale Eddies in the Global Ocean"
+  authors:
+    - family-names: Sastry
+      given-names: Parth
+    - family-names: Tandon
+      given-names: Amit
+  year: 2026
+  # journal / volume / doi to be completed on acceptance
