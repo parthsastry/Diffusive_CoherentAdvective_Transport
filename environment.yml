@@ -1,0 +1,32 @@
+# Python environment used for the processing, analysis and figure scripts.
+# Versions are those of the conda environment "FloatAnalysis" in which the
+# archived products and figures were made.
+#
+#   conda env create -f environment.yml
+#   conda activate FloatAnalysis
+#
+# The Julia environment for the idealised simulation (Fig. 5) is pinned in
+# src/simulation/Project.toml and Manifest.toml (Julia 1.12.5,
+# Oceananigans 0.114.0, CairoMakie 0.15.16, CUDA 6.4.2, JLD2 0.6.7).
+name: FloatAnalysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.3
+  - numpy=2.3.5
+  - scipy=1.16.3
+  - pandas=2.3.3
+  - xarray=2025.12.0
+  - dask=2026.1.1
+  - netcdf4=1.7.3
+  - h5netcdf=1.8.3
+  - h5py=3.16.0
+  - numba=0.63.1
+  - gsw=3.6.20
+  - gsw-xarray=0.5.0
+  - xhistogram=0.3.2
+  - tqdm=4.67.1
+  - matplotlib=3.10.9
+  - cartopy=0.25.0
+  - cmocean=4.0.3
+  - scienceplots=2.2.1
